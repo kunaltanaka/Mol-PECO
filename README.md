@@ -66,4 +66,3 @@ The scripts are located in folder ```baselines```.
 **Parameters**:
 - ```fp```: the fingerprints that we want to model; please choose from ```mordreds```, ```bfps```, and ```cfps```
 - ```model```: the classifier that we want to train; please choose from ```knn```, ```rf```, ```gb```, ```smote-knn```, ```smote-rf```, and ```smote-gb```; ```knn``` refers to K- Nearest Neighbor, ```rf``` refers to Random Forest, ```gb``` refers to Gradient Boosting, and ```smote``` refers to Synthetic Minority Oversampling Technique.
-
